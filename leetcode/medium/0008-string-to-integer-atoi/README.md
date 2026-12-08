@@ -114,9 +114,9 @@ Reading stops at the first non-digit character 'w'.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2 ms (beats 89.28%)  
-**Memory:** 43.3 MB (beats 65.74%)  
-**Submitted:** 2026-12-08T14:14:28.776Z  
+**Runtime:** 0 ms  
+**Memory:** 42 MB  
+**Submitted:** 2026-12-08T14:14:49.806Z  
 
 ```java
 
