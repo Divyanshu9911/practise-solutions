@@ -87,9 +87,9 @@ From sale_id = 7, we can conclude that Apple was sold for 9000 in the year 2011.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 1136 ms (beats 83.24%)  
+**Runtime:** 1080 ms (beats 89.23%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-19T04:13:20.524Z  
+**Submitted:** 2026-12-25T05:22:52.569Z  
 
 ```sql
 # Write your MySQL query statement below
