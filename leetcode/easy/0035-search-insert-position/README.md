@@ -40,17 +40,17 @@ Output: 4
 
  **Constraints:** 
 
-- 1 <= nums.length <= 104
-- -104 <= nums[i] <= 104
-- nums contains distinct values sorted in ascending order.
-- -104 <= target <= 104
+- `1 <= nums.length <= 104`
+- `-104 <= nums[i] <= 104`
+- `nums` contains **distinct** values sorted in **ascending** order.
+- `-104 <= target <= 104`
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 44.6 MB (beats 10.01%)  
-**Submitted:** 2026-12-11T03:08:55.951Z  
+**Memory:** 44.3 MB (beats 25.76%)  
+**Submitted:** 2026-12-27T13:26:00.753Z  
 
 ```java
 class Solution {
