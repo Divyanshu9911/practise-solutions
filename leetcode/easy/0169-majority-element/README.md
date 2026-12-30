@@ -44,33 +44,28 @@ Output: 2
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2 ms (beats 95.68%)  
-**Memory:** 62.8 MB (beats 23.06%)  
-**Submitted:** 2026-12-18T07:40:25.180Z  
+**Runtime:** 2 ms (beats 95.61%)  
+**Memory:** 63 MB (beats 12.17%)  
+**Submitted:** 2026-12-30T08:03:32.706Z  
 
 ```java
-
 class Solution {
     public int majorityElement(int[] nums) {
-        int candidate = 0;
-        int count = 0;
+       int majority = 0;
+       int count = 0;
 
-        for (int num : nums) {
-            if (count == 0) {
-                candidate = num;
-            }
-
-            if (num == candidate) {
-                count++;
-            } else {
-                count--;
-            }
+       for(int current : nums)  {
+        if(count==0){
+            majority=current;
+        }if(current==majority){
+            count++;
+        }else{
+            count--;
         }
-
-        return candidate;
+       }
+       return majority;
     }
 }
-
 ```
 
 ---
