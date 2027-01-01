@@ -44,36 +44,32 @@ Explanation: The result cannot be 2, because [-2,-1] is not a subarray.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2 ms (beats 86.51%)  
-**Memory:** 47.1 MB (beats 5.81%)  
-**Submitted:** 2027-01-01T17:04:23.955Z  
+**Runtime:** 3 ms (beats 27.99%)  
+**Memory:** 47.3 MB (beats 5.81%)  
+**Submitted:** 2027-01-01T17:36:22.131Z  
 
 ```java
 class Solution {
     public int maxProduct(int[] nums) {
+     int currentMax = nums[0];
+     int currentMin = nums[0];
+     int maxProduct = nums[0];
 
-        int currentMax = nums[0];
-        int currentMin = nums[0];
-        int maxProduct = nums[0];
+     for(int i=1;i<nums.length;i++){
+        int num = nums[i];
+        int prevMax = currentMax;
+        int prevMin = currentMin;
 
-        for (int i = 1; i < nums.length; i++) {
+        currentMax = Math.max(num,
+           Math.max(prevMax*num, prevMin*num));
 
-            int num = nums[i];
+           currentMin = Math.min(num,
+           Math.min(prevMax*num,prevMin*num));
 
-            int prevMax = currentMax;
-            int prevMin = currentMin;
-
-            currentMax = Math.max(num,
-                    Math.max(prevMax * num, prevMin * num));
-
-            currentMin = Math.min(num,
-                    Math.min(prevMax * num, prevMin * num));
-
-            maxProduct = Math.max(maxProduct, currentMax);
-        }
-
-        return maxProduct;
-
+           maxProduct = Math.max(maxProduct,currentMax);
+     }
+           return maxProduct;
+     
     }
 }
 ```
